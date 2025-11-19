@@ -1,0 +1,17 @@
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.DAL.deps.json
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.DAL.runtimeconfig.json
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.DAL.dll
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.DAL.pdb
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.DAL\bin\Debug\net9.0\Reflection.Models.pdb
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.csproj.AssemblyReference.cache
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.AssemblyInfoInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.AssemblyInfo.cs
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.csproj.CoreCompileInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflecti.8645692C.Up2Date
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.dll
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\refint\Reflection.DAL.dll
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.pdb
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\Reflection.DAL.genruntimeconfig.cache
+D:\MiniProject\BlueMirror\BlueMirror.DAL\obj\Debug\net9.0\ref\Reflection.DAL.dll

@@ -1,0 +1,15 @@
+To play Tracks :
+To play the tracks , in addition to the ClientID and Secret, you also need the Oauth and SDK for Spotify. 
+
+So i made the Oauth upfront in the first place when i'm accessing the app "Reflection"
+
+https://localhost:7241/Home/Albums/61JrslREXq98hurYL2hYoc
+
+
+sir the Tracks are not getting displayed.
+
+there is an error saying the URI didn't send any data.
+
+i used the spotify 
+
+Even though your controller correctly stores and uses the user access token, your service code (SpotifyService) still fetches a new app-level token every time it calls Spotify APIs. This will break playback and cause token mismatch issues.

@@ -1,0 +1,368 @@
+/* Global Styles */
+body {
+    background-color: #e6f2ff;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+/* Page container */
+.page-center {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 10px 20px 20px 20px;
+    background-color: #e6f2ff;
+}
+
+/* General Headings */
+h2, .form-title, .albums-title, .tracks-heading, .favorites-heading {
+    text-align: center;
+    color: #005A9C;
+    margin-bottom: 20px;
+}
+
+/* Search Section */
+.search-form {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.search-box {
+    padding: 8px;
+    width: 200px;
+}
+
+.search-button {
+    padding: 10px 20px;
+    background-color: #005A9C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Navigation Buttons */
+/* Navigation Buttons */
+.navigation-buttons {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    font-size: 24px;
+    color: #005A9C;
+    margin: 0 60px 10px 0; /* increased right margin from 10px to 40px */
+    cursor: pointer;
+}
+
+
+
+
+
+.nav-button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: #005A9C;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+    .nav-button.disabled {
+        opacity: 0.3;
+        cursor: not-allowed;
+        pointer-events: none;
+    }
+
+/* Artist Card Styles */
+.artist-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.artist-card {
+    border: 1px solid #ccc;
+    width: 150px;
+    height: 260px; /* Adjusted to better enclose full name */
+    margin: 10px;
+    text-align: center;
+    background-color: #fff;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.artist-link {
+    text-decoration: none;
+    color: black;
+}
+
+.artist-image {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.artist-name-container {
+    padding: 10px;
+    height: 60px;
+    overflow: hidden;
+}
+
+.artist-name {
+    font-weight: bold;
+    color: #005A9C;
+    word-wrap: break-word;
+    white-space: normal;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    padding: 5px;
+    font-size: 16px;
+    line-height: 1.2em;
+    max-height: 2.4em;
+    display: block;
+}
+
+.no-artists {
+    text-align: center;
+    font-style: italic;
+    color: gray;
+}
+
+/* Album Cards */
+.albums-container {
+    padding: 20px;
+    min-height: 100vh;
+}
+
+.albums-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.album-card {
+    width: 200px;
+    height: 260px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+    background-color: white;
+}
+
+.album-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.album-title {
+    color: #005A9C;
+    font-weight: bold;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 10px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.album-card:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.album-button {
+    background-color: #e6f2fb;
+    padding: 5px 10px;
+    border: 1px solid #005A9C;
+    border-radius: 0;
+    text-decoration: none;
+    color: #005A9C;
+    margin-top: auto;
+}
+
+.album-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+
+/* Tracks */
+.tracks-heading {
+    color: #005A9C;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.track-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+    gap: 20px;
+}
+
+.track-name-link {
+    font-weight: bold;
+    text-decoration: none;
+    color: #005A9C;
+}
+
+.track-name {
+    flex: 1;
+    text-align: left;
+}
+
+.track-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+    min-width: 300px;
+    text-align: right;
+}
+
+.play-link {
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: green;
+}
+
+.track-form, .remove-form {
+    display: inline;
+}
+
+.favorite-button, .remove-button {
+    border: none;
+    background: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-button {
+    color: green;
+}
+
+.remove-button {
+    color: red;
+}
+
+.no-tracks, .no-favorites {
+    color: gray;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Favorites */
+.favorites-heading {
+    font-size: 24px;
+}
+
+.favorites-message {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Login Form */
+.login-container {
+    text-align: center;
+    width: 100%;
+}
+
+.login-form {
+    max-width: 400px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    padding: 25px;
+    border-radius: 8px;
+    background-color: white;
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+    .form-group label {
+        display: block;
+        font-weight: bold;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 12px 10px;
+        font-size: 16px;
+        box-sizing: border-box;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+.validation-message {
+    color: red;
+}
+
+.submit-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 20px;
+    background-color: #005A9C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.register-link, .login-link {
+    color: #005A9C;
+    margin-top: 15px;
+    text-align: center;
+    display: block;
+}
+
+.message-success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.message-error {
+    color: red;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Registration Form */
+.register-container {
+    text-align: center;
+    width: 100%;
+}
+
+.register-form {
+    max-width: 600px;
+    margin: 0 auto;
+    border: 1px solid #ccc;
+    padding: 30px;
+    border-radius: 8px;
+    background-color: white;
+    text-align: left;
+}

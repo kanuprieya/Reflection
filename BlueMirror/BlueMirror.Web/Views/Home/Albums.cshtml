@@ -1,0 +1,33 @@
+﻿@using Reflection.Models.ViewModels
+@model List<AlbumViewModel>
+
+
+
+
+<div class="albums-container">
+    <h2 class="albums-title">Albums</h2>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="albums-grid">
+            @foreach (var album in Model)
+            {
+
+
+
+                <a asp-action="Tracks" asp-route-id="@album.Id" class="album-link">
+                    <div class="album-card">
+                        <img src="@album.ImageUrl" alt="@album.Name" class="album-image" />
+                        <p class="album-title" title="@album.Name">@album.Name</p>
+                    </div>
+                </a>
+
+
+            }
+        </div>
+    }
+    else
+    {
+        <p class="no-albums">No albums found.</p>
+    }
+</div>

@@ -1,0 +1,41 @@
+﻿@model List<Reflection.Models.Entities.Favorite>
+
+<h2 class="favorites-heading">@ViewBag.FirstName's Favorite Songs</h2>
+
+@if (TempData["Message"] != null)
+{
+    <div class="favorites-message">
+        @TempData["Message"]
+    </div>
+}
+
+@if (Model.Any())
+{
+    foreach (var track in Model)
+    {
+        var spotifyUrl = string.Format(ViewBag.TrackBaseUrl, track.TrackId);
+
+        <div class="favorite-track">
+            <div>
+                <a href="@spotifyUrl" target="_blank" class="track-name-link">
+                    @track.TrackName
+                </a>
+            </div>
+
+            <div class="track-actions">
+                <a href="@spotifyUrl" target="_blank" class="play-link">Play</a>
+
+                <form method="post" asp-controller="Favorites" asp-action="Remove" class="remove-form">
+                    <input type="hidden" name="trackId" value="@track.TrackId" />
+                    <button type="submit" class="remove-button">
+                        Remove from Favorites
+                    </button>
+                </form>
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p class="no-favorites">No Tracks In Favorites Yet!</p>
+}

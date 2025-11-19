@@ -1,0 +1,14 @@
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\Reflection.Models.deps.json
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\Reflection.Models.runtimeconfig.json
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\Reflection.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\Reflection.Models.pdb
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.csproj.AssemblyReference.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.AssemblyInfoInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.AssemblyInfo.cs
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.csproj.CoreCompileInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\refint\Reflection.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.pdb
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\Reflection.Models.genruntimeconfig.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\ref\Reflection.Models.dll

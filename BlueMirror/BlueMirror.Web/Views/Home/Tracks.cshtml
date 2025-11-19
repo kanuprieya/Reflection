@@ -1,0 +1,47 @@
+﻿@model List<Reflection.Models.ViewModels.TrackViewModel>
+
+<h2 class="tracks-heading">Tracks</h2>
+
+@if (Model != null)
+{
+    foreach (var track in Model)
+    {
+        var spotifyUrl = string.Format(ViewBag.TrackBaseUrl, track.Id);
+
+        <div class="track-container">
+            <div class="track-name">
+                <a href="@spotifyUrl" target="_blank" class="track-name-link">
+                    @track.Name
+                </a>
+            </div>
+
+            <div class="track-actions">
+                <a href="@spotifyUrl" target="_blank" class="play-link">Play</a>
+
+                @if (!track.IsFavorite)
+                {
+                    <form method="post" asp-controller="Favorites" asp-action="Add" class="track-form">
+                        <input type="hidden" name="trackId" value="@track.Id" />
+                        <input type="hidden" name="trackName" value="@track.Name" />
+                        <button type="submit" class="favorite-button add-button">
+                            Add to Favorites
+                        </button>
+                    </form>
+                }
+                else
+                {
+                    <form method="post" asp-controller="Favorites" asp-action="Remove" class="track-form">
+                        <input type="hidden" name="trackId" value="@track.Id" />
+                        <button type="submit" class="favorite-button remove-button">
+                            Remove from Favorites
+                        </button>
+                    </form>
+                }
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p class="no-tracks">No Tracks</p>
+}

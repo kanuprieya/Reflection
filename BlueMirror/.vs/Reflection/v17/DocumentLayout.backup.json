@@ -1,0 +1,534 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MiniProject\\BlueMirror\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\home\\tracks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\home\\tracks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\home\\artists.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\home\\artists.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\home\\albums.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\home\\albums.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\favorites\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\favorites\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\controllers\\favoritescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\services\\favoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\services\\favoriteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\services\\spotifyauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\services\\spotifyauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\entities\\favorite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\services\\spotifyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\services\\spotifyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|d:\\miniproject\\bluemirror\\bluemirror.dal\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|solutionrelative:bluemirror.dal\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|d:\\miniproject\\bluemirror\\bluemirror.dal\\repository\\favoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|solutionrelative:bluemirror.dal\\repository\\favoriterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\viewmodels\\albumviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\viewmodels\\albumviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|d:\\miniproject\\bluemirror\\bluemirror.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79BAE4CF-4887-4678-8193-15408F64C806}|BlueMirror.DAL\\Reflection.DAL.csproj|solutionrelative:bluemirror.dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\viewmodels\\trackviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\viewmodels\\trackviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|d:\\miniproject\\bluemirror\\bluemirror.models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B481F87B-1091-4611-A705-D9BE70E6DA58}|BlueMirror.Models\\Reflection.Models.csproj|solutionrelative:bluemirror.models\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|d:\\miniproject\\bluemirror\\bluemirror.bll\\reflection.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{86587B0F-4DAC-42FA-B570-3D880D512AA9}|BlueMirror.BLL\\Reflection.BLL.csproj|solutionrelative:bluemirror.bll\\reflection.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|d:\\miniproject\\bluemirror\\bluemirror.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B47FEB-DB5A-4804-985E-DB0D5AA0BEF3}|BlueMirror.Web\\Reflection.Web.csproj|solutionrelative:bluemirror.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 47,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 353,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tracks.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Tracks.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Home\\Tracks.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Tracks.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Home\\Tracks.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T11:32:22.066Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Favorites\\List.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Favorites\\List.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Favorites\\List.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Favorites\\List.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T14:28:36.955Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "BlueMirror.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-07-30T05:46:05.832Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "BlueMirror.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T14:23:54.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Albums.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Albums.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Home\\Albums.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Albums.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Home\\Albums.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T05:36:45.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T16:54:31.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAswGMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T07:07:59.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Artists.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Artists.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Home\\Artists.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Artists.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Home\\Artists.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-24T03:23:04.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-27T15:33:38.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BlueMirror.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T02:59:31.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FavoritesController.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\FavoritesController.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Controllers\\FavoritesController.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Controllers\\FavoritesController.cs",
+              "RelativeToolTip": "BlueMirror.Web\\Controllers\\FavoritesController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwEMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T11:51:34.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FavoriteService.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\FavoriteService.cs",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Services\\FavoriteService.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\FavoriteService.cs",
+              "RelativeToolTip": "BlueMirror.BLL\\Services\\FavoriteService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T16:51:19.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SpotifyAuthService.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\SpotifyAuthService.cs",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Services\\SpotifyAuthService.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\SpotifyAuthService.cs",
+              "RelativeToolTip": "BlueMirror.BLL\\Services\\SpotifyAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T04:26:14.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Services\\UserService.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\UserService.cs",
+              "RelativeToolTip": "BlueMirror.BLL\\Services\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T03:57:06.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Favorite.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\Entities\\Favorite.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\Entities\\Favorite.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\Entities\\Favorite.cs",
+              "RelativeToolTip": "BlueMirror.Models\\Entities\\Favorite.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T14:33:52.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SpotifyService.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\SpotifyService.cs",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Services\\SpotifyService.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Services\\SpotifyService.cs",
+              "RelativeToolTip": "BlueMirror.BLL\\Services\\SpotifyService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T04:40:42.796Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "BlueMirror.DAL\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "BlueMirror.DAL\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T07:27:07.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FavoriteRepository.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Repository\\FavoriteRepository.cs",
+              "RelativeDocumentMoniker": "BlueMirror.DAL\\Repository\\FavoriteRepository.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Repository\\FavoriteRepository.cs",
+              "RelativeToolTip": "BlueMirror.DAL\\Repository\\FavoriteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T07:27:03.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "BlueMirror.Models\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:19:13.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-30T13:49:26.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AlbumViewModel.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\AlbumViewModel.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\ViewModels\\AlbumViewModel.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\AlbumViewModel.cs",
+              "RelativeToolTip": "BlueMirror.Models\\ViewModels\\AlbumViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:43:20.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Class1.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Class1.cs",
+              "RelativeToolTip": "BlueMirror.BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T05:42:48.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "BlueMirror.DAL\\AppDbContext.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\AppDbContext.cs",
+              "RelativeToolTip": "BlueMirror.DAL\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T07:51:15.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\Entities\\User.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\Entities\\User.cs",
+              "RelativeToolTip": "BlueMirror.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T04:35:39.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TrackViewModel.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\TrackViewModel.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\ViewModels\\TrackViewModel.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\TrackViewModel.cs",
+              "RelativeToolTip": "BlueMirror.Models\\ViewModels\\TrackViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T15:40:16.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Models\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Models\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "BlueMirror.Models\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T16:21:00.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\appsettings.json",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\appsettings.json",
+              "RelativeToolTip": "BlueMirror.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-24T05:27:18.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Reflection.BLL.csproj",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Reflection.BLL.csproj",
+              "RelativeDocumentMoniker": "BlueMirror.BLL\\Reflection.BLL.csproj",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.BLL\\Reflection.BLL.csproj",
+              "RelativeToolTip": "BlueMirror.BLL\\Reflection.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-24T06:32:37.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "BlueMirror.Web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-25T03:17:55.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "BlueMirror.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "BlueMirror.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T05:36:38.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250724044006_AddNewT.cs",
+              "DocumentMoniker": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs",
+              "RelativeDocumentMoniker": "BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs",
+              "ToolTip": "D:\\MiniProject\\BlueMirror\\BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs",
+              "RelativeToolTip": "BlueMirror.DAL\\Migrations\\20250724044006_AddNewT.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T04:40:06.393Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "artists": {
+    "items": [
+      {
+        "id": "06HL4z0CvFAxyc27GXpf02",
+        "name": "Taylor Swift",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb02d29b89d7d70f23c4ef1e07",
+            "height": 640,
+            "width": 640
+          }
+        ],
+        "genres": ["pop", "country", "dance pop"],
+        "followers": {
+          "total": 100000000
+        },
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/06HL4z0CvFAxyc27GXpf02"
+        }
+      },
+      {
+        "id": "6eUKZXaKkcviH0Ku9w2n3V",
+        "name": "Ed Sheeran",
+        "images": [
+          {
+            "url": "https://i.scdn.co/image/ab6761610000e5eb5b6e4a7d05bda9997ed092d5",
+            "height": 640,
+            "width": 640
+          }
+        ],
+        "genres": ["pop", "uk pop"],
+        "followers": {
+          "total": 95000000
+        },
+        "external_urls": {
+          "spotify": "https://open.spotify.com/artist/6eUKZXaKkcviH0Ku9w2n3V"
+        }
+      }
+    ]
+  }
+}
+
+
+
+Spotify can have multiple images .The first one is [0]. the second can be [1],[2]... etc

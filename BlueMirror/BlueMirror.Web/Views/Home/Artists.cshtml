@@ -1,0 +1,55 @@
+﻿@using Reflection.Models.ViewModels
+@model List<ArtistViewModel>
+
+<div class="artist-container">
+    <h2 class="artist-heading">Discover Artists</h2>
+
+    <form method="get" asp-controller="Home" asp-action="Artists" class="search-form">
+        <input type="text" name="searchArtist" placeholder="Type artist name..." value="@ViewBag.SearchQuery"
+               class="search-box" />
+        <button type="submit" class="search-button">Search</button>
+    </form>
+
+    <div class="navigation-buttons">
+        <form method="get" asp-controller="Home" asp-action="Artists">
+            <input type="hidden" name="searchArtist" value="@ViewBag.SearchQuery" />
+            <input type="hidden" name="page" value="@(ViewBag.CurrentPage - 1)" />
+            <button type="submit"
+                    class="nav-button @(ViewBag.CurrentPage > 1 ? "" : "disabled")"
+                    title="Previous Page">
+                &lt;
+            </button>
+        </form>
+
+        <form method="get" asp-controller="Home" asp-action="Artists">
+            <input type="hidden" name="searchArtist" value="@ViewBag.SearchQuery" />
+            <input type="hidden" name="page" value="@(ViewBag.CurrentPage + 1)" />
+            <button type="submit"
+                    class="nav-button @(ViewBag.HasMore == true ? "" : "disabled")"
+                    title="Next Page">
+                &gt;
+            </button>
+        </form>
+    </div>
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="artist-grid">
+            @foreach (var artist in Model)
+            {
+                <div class="artist-card">
+                    <a asp-action="Albums" asp-route-id="@artist.Id" class="artist-link">
+                        <img src="@artist.ImageUrl" alt="@artist.Name" class="artist-image" />
+                        <div class="artist-name-container">
+                            <p class="artist-name">@artist.Name</p>
+                        </div>
+                    </a>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <p class="no-artists">No Artists Found!</p>
+    }
+</div>

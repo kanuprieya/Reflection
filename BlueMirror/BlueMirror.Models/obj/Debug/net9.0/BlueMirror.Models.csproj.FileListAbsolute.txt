@@ -1,0 +1,12 @@
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\BlueMirror.Models.deps.json
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\BlueMirror.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\bin\Debug\net9.0\BlueMirror.Models.pdb
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.csproj.AssemblyReference.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.AssemblyInfoInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.AssemblyInfo.cs
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.csproj.CoreCompileInputs.cache
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\refint\BlueMirror.Models.dll
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\BlueMirror.Models.pdb
+D:\MiniProject\BlueMirror\BlueMirror.Models\obj\Debug\net9.0\ref\BlueMirror.Models.dll
